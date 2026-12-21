@@ -53,8 +53,8 @@ The corpus files themselves (`fdata.csv`, `final.csv`, `qa_alpaca_cleaned.json` 
 ## Getting started
 
 ```bash
-git clone https://github.com/pramanik-souvik/499-Part1.git
-cd 499-Part1
+git clone https://github.com/pramanik-souvik/bangla-corpus-nlp-capstone.git
+cd bangla-corpus-nlp-capstone
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
